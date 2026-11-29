@@ -11,7 +11,7 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 68994,
+            "stars": 68997,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -31,7 +31,7 @@
                 "windows"
             ],
             "category": "context",
-            "stars": 22579,
+            "stars": 22597,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -50,9 +50,9 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 4499,
+            "stars": 4498,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://gptme.org/"
@@ -67,7 +67,7 @@
                 "selfhost"
             ],
             "category": "agent",
-            "stars": 18421,
+            "stars": 18424,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -83,9 +83,9 @@
                 "selfhost"
             ],
             "category": "agent",
-            "stars": 11247,
+            "stars": 11248,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "NOASSERTION",
             "homepage_url": "https://agent.theten.ai/"
@@ -99,9 +99,9 @@
                 "selfhost"
             ],
             "category": "agent",
-            "stars": 50657,
+            "stars": 50663,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Ruby",
             "license": "MIT",
             "homepage_url": ""
@@ -115,7 +115,7 @@
                 "selfhost"
             ],
             "category": "agent",
-            "stars": 36271,
+            "stars": 36270,
             "flags": [],
             "last_commit": "04/29/2025",
             "language": "TypeScript",
@@ -131,11 +131,11 @@
                 "selfhost"
             ],
             "category": "agent",
-            "stars": 188218,
+            "stars": 188214,
             "flags": [
                 "custom-license"
             ],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://agpt.co"
@@ -152,7 +152,7 @@
                 "selfhost"
             ],
             "category": "agent",
-            "stars": 17924,
+            "stars": 17926,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -168,7 +168,7 @@
                 "selfhost"
             ],
             "category": "ai-image-gui",
-            "stars": 165396,
+            "stars": 165405,
             "flags": [],
             "last_commit": "03/02/2026",
             "language": "Python",
@@ -184,9 +184,9 @@
                 "selfhost"
             ],
             "category": "ai-image-gui",
-            "stars": 148959,
+            "stars": 149106,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "https://www.comfy.org/"
@@ -201,9 +201,9 @@
                 "selfhost"
             ],
             "category": "ai-image-gui",
-            "stars": 29177,
+            "stars": 29187,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://invoke-ai.github.io/InvokeAI/"
@@ -235,7 +235,7 @@
                 "selfhost"
             ],
             "category": "ai-image-gui",
-            "stars": 53981,
+            "stars": 53996,
             "flags": [],
             "last_commit": "12/01/2025",
             "language": "Python",
@@ -251,9 +251,9 @@
                 "selfhost"
             ],
             "category": "ai-image-gui",
-            "stars": 7385,
+            "stars": 7383,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "Python",
             "license": "Apache-2.0",
             "homepage_url": "https://vladmandic.github.io/sdnext/"
@@ -267,7 +267,7 @@
                 "cross"
             ],
             "category": "ai-utilities",
-            "stars": 33734,
+            "stars": 33740,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "JavaScript",
@@ -285,7 +285,7 @@
                 "cross"
             ],
             "category": "all-in-one",
-            "stars": 10610,
+            "stars": 10614,
             "flags": [],
             "last_commit": "02/23/2026",
             "language": "Rust",
@@ -302,9 +302,9 @@
                 "selfhost"
             ],
             "category": "all-in-one",
-            "stars": 86215,
+            "stars": 86239,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://lobehub.com"
@@ -319,7 +319,7 @@
                 "selfhost"
             ],
             "category": "all-in-one",
-            "stars": 38271,
+            "stars": 38281,
             "flags": [],
             "last_commit": "08/02/2026",
             "language": "Python",
@@ -337,7 +337,7 @@
             "category": "assistant",
             "stars": 17732,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://getleon.ai"
@@ -353,7 +353,7 @@
                 "selfhost"
             ],
             "category": "information-processing",
-            "stars": 7483,
+            "stars": 7487,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -370,7 +370,7 @@
                 "selfhost"
             ],
             "category": "information-processing",
-            "stars": 211846,
+            "stars": 212460,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -386,7 +386,7 @@
                 "selfhost"
             ],
             "category": "information-processing",
-            "stars": 22410,
+            "stars": 22408,
             "flags": [],
             "last_commit": "07/07/2025",
             "language": "TypeScript",
@@ -404,7 +404,7 @@
                 "cross"
             ],
             "category": "information-processing",
-            "stars": 7771,
+            "stars": 7772,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Rust",
@@ -423,9 +423,9 @@
                 "web-cloud"
             ],
             "category": "information-processing",
-            "stars": 29483,
+            "stars": 29496,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://repomix.com"
@@ -442,9 +442,9 @@
                 "cross"
             ],
             "category": "information-processing",
-            "stars": 71157,
+            "stars": 71182,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://docling-project.github.io/docling"
@@ -458,7 +458,7 @@
                 "selfhost"
             ],
             "category": "llm-gui",
-            "stars": 159703,
+            "stars": 159766,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Svelte",
@@ -474,7 +474,7 @@
                 "cross"
             ],
             "category": "llm-gui",
-            "stars": 77343,
+            "stars": 77339,
             "flags": [],
             "last_commit": "05/27/2025",
             "language": "C++",
@@ -490,7 +490,7 @@
                 "cross"
             ],
             "category": "llm-gui",
-            "stars": 46252,
+            "stars": 46273,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Rust",
@@ -506,7 +506,7 @@
                 "cross"
             ],
             "category": "llm-gui",
-            "stars": 42557,
+            "stars": 42565,
             "flags": [],
             "last_commit": "11/18/2026",
             "language": "TypeScript",
@@ -522,7 +522,7 @@
                 "selfhost"
             ],
             "category": "llm-gui",
-            "stars": 47756,
+            "stars": 47758,
             "flags": [],
             "last_commit": "08/17/2026",
             "language": "Python",
@@ -538,9 +538,9 @@
                 "cross"
             ],
             "category": "llm-gui",
-            "stars": 53937,
+            "stars": 53956,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://cherryai.com"
@@ -554,7 +554,7 @@
                 "selfhost"
             ],
             "category": "llm-gui",
-            "stars": 36169,
+            "stars": 36197,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "JavaScript",
@@ -589,9 +589,9 @@
                 "selfhost"
             ],
             "category": "llm-gui",
-            "stars": 47599,
+            "stars": 47630,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://librechat.ai/"
@@ -605,7 +605,7 @@
                 "selfhost"
             ],
             "category": "llm-gui",
-            "stars": 11918,
+            "stars": 11916,
             "flags": [],
             "last_commit": "10/09/2025",
             "language": "Python",
@@ -614,7 +614,7 @@
         },
         {
             "name": "Ollama",
-            "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+            "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
             "repo_url": "https://github.com/ollama/ollama",
             "tags": [
                 "cli",
@@ -625,9 +625,9 @@
                 "selfhost"
             ],
             "category": "manager",
-            "stars": 188343,
+            "stars": 188437,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": "https://ollama.com"
@@ -641,7 +641,7 @@
                 "cross"
             ],
             "category": "manager",
-            "stars": 9091,
+            "stars": 9096,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "C#",
@@ -679,7 +679,7 @@
                 "cross"
             ],
             "category": "model-tools",
-            "stars": 31466,
+            "stars": 31474,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -698,9 +698,9 @@
                 "cross"
             ],
             "category": "model-tools",
-            "stars": 43328,
+            "stars": 43330,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "Apache-2.0",
             "homepage_url": "https://docs.agno.com"
@@ -714,9 +714,9 @@
                 "cross"
             ],
             "category": "model-tools",
-            "stars": 5303,
+            "stars": 5304,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "NOASSERTION",
             "homepage_url": "https://kiln.tech"
@@ -730,7 +730,7 @@
                 "cross"
             ],
             "category": "rag",
-            "stars": 68713,
+            "stars": 68743,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "JavaScript",
@@ -746,7 +746,7 @@
                 "selfhost"
             ],
             "category": "rag",
-            "stars": 25940,
+            "stars": 25941,
             "flags": [],
             "last_commit": "07/14/2026",
             "language": "Python",
@@ -778,7 +778,7 @@
                 "selfhost"
             ],
             "category": "rag",
-            "stars": 94846,
+            "stars": 94881,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -797,7 +797,7 @@
                 "cross"
             ],
             "category": "rag",
-            "stars": 9684,
+            "stars": 9692,
             "flags": [],
             "last_commit": "11/16/2026",
             "language": "Python",
@@ -816,7 +816,7 @@
                 "selfhost"
             ],
             "category": "rag",
-            "stars": 8114,
+            "stars": 8115,
             "flags": [],
             "last_commit": "11/07/2025",
             "language": "Python",
@@ -834,7 +834,7 @@
             "category": "rag",
             "stars": 2987,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://tidb.ai"
@@ -849,12 +849,12 @@
                 "selfhost"
             ],
             "category": "rag",
-            "stars": 18392,
+            "stars": 18391,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Python",
             "license": "MIT",
-            "homepage_url": "https://app.docsgpt.cloud/"
+            "homepage_url": "https://www.docsgpt.cloud/"
         },
         {
             "name": "DeepSearcher",
@@ -886,9 +886,9 @@
                 "selfhost"
             ],
             "category": "research",
-            "stars": 30969,
+            "stars": 30977,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/28/2026",
             "language": "Python",
             "license": "Apache-2.0",
             "homepage_url": "https://gptr.dev"
@@ -902,7 +902,7 @@
                 "cross"
             ],
             "category": "chat",
-            "stars": 29709,
+            "stars": 29716,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Kotlin",
@@ -918,7 +918,7 @@
                 "cross"
             ],
             "category": "chat",
-            "stars": 33712,
+            "stars": 33725,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C++",
@@ -936,9 +936,9 @@
                 "cross"
             ],
             "category": "chat",
-            "stars": 19790,
+            "stars": 19794,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Haskell",
             "license": "AGPL-3.0",
             "homepage_url": "https://simplex.chat"
@@ -952,7 +952,7 @@
                 "selfhost"
             ],
             "category": "collaboration",
-            "stars": 39724,
+            "stars": 39736,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -969,9 +969,9 @@
                 "web-cloud"
             ],
             "category": "collaboration",
-            "stars": 26319,
+            "stars": 26326,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "Apache-2.0",
             "homepage_url": "https://zulip.com"
@@ -986,9 +986,9 @@
                 "web-cloud"
             ],
             "category": "collaboration",
-            "stars": 46517,
+            "stars": 46504,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://rocket.chat/"
@@ -1002,7 +1002,7 @@
                 "cross"
             ],
             "category": "mail",
-            "stars": 18041,
+            "stars": 18042,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "TypeScript",
@@ -1018,7 +1018,7 @@
                 "cross"
             ],
             "category": "mail",
-            "stars": 14312,
+            "stars": 14314,
             "flags": [
                 "custom-description"
             ],
@@ -1038,7 +1038,7 @@
                 "web-cloud"
             ],
             "category": "video-conference",
-            "stars": 30303,
+            "stars": 30318,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -1074,7 +1074,7 @@
                 "cross"
             ],
             "category": "backup",
-            "stars": 14846,
+            "stars": 14875,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "Go",
@@ -1092,9 +1092,9 @@
                 "cross"
             ],
             "category": "backup",
-            "stars": 37515,
+            "stars": 37541,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Go",
             "license": "BSD-2-Clause",
             "homepage_url": "https://restic.net"
@@ -1108,9 +1108,9 @@
                 "cross"
             ],
             "category": "backup",
-            "stars": 15230,
+            "stars": 15234,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "NOASSERTION",
             "homepage_url": ""
@@ -1126,7 +1126,7 @@
                 "cross"
             ],
             "category": "backup",
-            "stars": 13958,
+            "stars": 13959,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Python",
@@ -1144,7 +1144,7 @@
                 "cross"
             ],
             "category": "backup",
-            "stars": 61333,
+            "stars": 61358,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -1177,7 +1177,7 @@
                 "selfhost"
             ],
             "category": "backup",
-            "stars": 7999,
+            "stars": 8006,
             "flags": [],
             "last_commit": "11/20/2026",
             "language": "TypeScript",
@@ -1212,9 +1212,9 @@
                 "selfhost"
             ],
             "category": "storage",
-            "stars": 37654,
+            "stars": 37671,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "PHP",
             "license": "AGPL-3.0",
             "homepage_url": "https://nextcloud.com"
@@ -1231,7 +1231,7 @@
                 "selfhost"
             ],
             "category": "storage",
-            "stars": 15506,
+            "stars": 15504,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "C",
@@ -1249,7 +1249,7 @@
             "category": "storage",
             "stars": 8851,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/29/2026",
             "language": "PHP",
             "license": "AGPL-3.0",
             "homepage_url": "https://owncloud.com"
@@ -1265,7 +1265,7 @@
             "category": "storage",
             "stars": 17273,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "https://ceph.io"
@@ -1297,7 +1297,7 @@
                 "cross"
             ],
             "category": "sync",
-            "stars": 90935,
+            "stars": 90992,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Go",
@@ -1315,7 +1315,7 @@
                 "macos"
             ],
             "category": "sync",
-            "stars": 4053,
+            "stars": 4054,
             "flags": [],
             "last_commit": "11/12/2026",
             "language": "Objective-C",
@@ -1333,9 +1333,9 @@
                 "cross"
             ],
             "category": "sync",
-            "stars": 5385,
+            "stars": 5387,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "C",
             "license": "NOASSERTION",
             "homepage_url": "https://rsync.samba.org"
@@ -1368,9 +1368,9 @@
                 "jetbrains"
             ],
             "category": "code-assistant",
-            "stars": 36584,
+            "stars": 36589,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://continue.dev"
@@ -1384,9 +1384,9 @@
                 "vscode"
             ],
             "category": "code-assistant",
-            "stars": 71958,
+            "stars": 71978,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://cline.bot"
@@ -1402,7 +1402,7 @@
                 "cross"
             ],
             "category": "code-assistant",
-            "stars": 57089,
+            "stars": 57117,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Rust",
@@ -1419,7 +1419,7 @@
                 "web-cloud"
             ],
             "category": "code-assistant",
-            "stars": 71507,
+            "stars": 71513,
             "flags": [],
             "last_commit": "01/21/2026",
             "language": "Python",
@@ -1435,7 +1435,7 @@
                 "vscode"
             ],
             "category": "code-assistant",
-            "stars": 24238,
+            "stars": 24236,
             "flags": [],
             "last_commit": "05/15/2026",
             "language": "TypeScript",
@@ -1470,7 +1470,7 @@
                 "cross"
             ],
             "category": "code-assistant",
-            "stars": 15930,
+            "stars": 15934,
             "flags": [],
             "last_commit": "10/03/2025",
             "language": "Go",
@@ -1488,7 +1488,7 @@
                 "cross"
             ],
             "category": "code-assistant",
-            "stars": 33639,
+            "stars": 33633,
             "flags": [],
             "last_commit": "06/18/2026",
             "language": "Python",
@@ -1506,7 +1506,7 @@
                 "cross"
             ],
             "category": "code-assistant",
-            "stars": 50288,
+            "stars": 50302,
             "flags": [],
             "last_commit": "05/22/2026",
             "language": "Python",
@@ -1523,9 +1523,9 @@
                 "selfhost"
             ],
             "category": "code-assistant",
-            "stars": 94478,
+            "stars": 94524,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://openhands.dev"
@@ -1542,9 +1542,9 @@
                 "linux"
             ],
             "category": "code-editor",
-            "stars": 95872,
+            "stars": 95936,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "NOASSERTION",
             "homepage_url": "https://zed.dev"
@@ -1560,7 +1560,7 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 47066,
+            "stars": 47093,
             "flags": [],
             "last_commit": "11/20/2026",
             "language": "Rust",
@@ -1576,9 +1576,9 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 39133,
+            "stars": 39138,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": "https://lap.dev/lapce/"
@@ -1595,7 +1595,7 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 41318,
+            "stars": 41317,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Vim Script",
@@ -1613,9 +1613,9 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 103891,
+            "stars": 103972,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Vim Script",
             "license": "NOASSERTION",
             "homepage_url": "https://neovim.io"
@@ -1631,7 +1631,7 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 28568,
+            "stars": 28567,
             "flags": [],
             "last_commit": "10/24/2026",
             "language": "Lua",
@@ -1665,9 +1665,9 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 195709,
+            "stars": 195819,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://code.visualstudio.com"
@@ -1681,7 +1681,7 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 34303,
+            "stars": 34316,
             "flags": [],
             "last_commit": "10/31/2026",
             "language": "Shell",
@@ -1697,7 +1697,7 @@
                 "macos"
             ],
             "category": "code-editor",
-            "stars": 23136,
+            "stars": 23139,
             "flags": [],
             "last_commit": "10/17/2026",
             "language": "Swift",
@@ -1713,7 +1713,7 @@
                 "selfhost"
             ],
             "category": "code-editor",
-            "stars": 79967,
+            "stars": 79975,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "TypeScript",
@@ -1748,7 +1748,7 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 32330,
+            "stars": 32329,
             "flags": [],
             "last_commit": "09/29/2026",
             "language": "C#",
@@ -1764,7 +1764,7 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 7116,
+            "stars": 7115,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "TypeScript",
@@ -1782,7 +1782,7 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 7355,
+            "stars": 7361,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Rust",
@@ -1800,7 +1800,7 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 61508,
+            "stars": 61598,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -1816,7 +1816,7 @@
                 "cross"
             ],
             "category": "game-engine",
-            "stars": 120988,
+            "stars": 121115,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "C++",
@@ -1832,9 +1832,9 @@
                 "cross"
             ],
             "category": "game-engine",
-            "stars": 29393,
+            "stars": 29428,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "JavaScript",
             "license": "NOASSERTION",
             "homepage_url": "https://gdevelop.io"
@@ -1848,9 +1848,9 @@
                 "cross"
             ],
             "category": "git-client",
-            "stars": 22153,
+            "stars": 22155,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://github.com/apps/desktop"
@@ -1864,9 +1864,9 @@
                 "cross"
             ],
             "category": "ide",
-            "stars": 20764,
+            "stars": 20767,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Java",
             "license": "NOASSERTION",
             "homepage_url": "https://jetbrains.com/idea"
@@ -1882,7 +1882,7 @@
                 "cross"
             ],
             "category": "language-package-manager",
-            "stars": 8132,
+            "stars": 8141,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -1900,9 +1900,9 @@
                 "cross"
             ],
             "category": "language-package-manager",
-            "stars": 37166,
+            "stars": 37186,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://pnpm.io"
@@ -1918,9 +1918,9 @@
                 "cross"
             ],
             "category": "language-package-manager",
-            "stars": 96973,
+            "stars": 97067,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "NOASSERTION",
             "homepage_url": "https://bun.com"
@@ -1936,9 +1936,9 @@
                 "cross"
             ],
             "category": "language-package-manager",
-            "stars": 92679,
+            "stars": 92688,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": "https://docs.astral.sh/uv"
@@ -1952,9 +1952,9 @@
                 "cross"
             ],
             "category": "game-launcher",
-            "stars": 12714,
+            "stars": 12727,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "GPL-3.0",
             "homepage_url": "https://heroicgameslauncher.com"
@@ -1968,7 +1968,7 @@
                 "windows"
             ],
             "category": "game-launcher",
-            "stars": 14625,
+            "stars": 14630,
             "flags": [],
             "last_commit": "11/18/2026",
             "language": "C#",
@@ -1984,9 +1984,9 @@
                 "selfhost"
             ],
             "category": "game-launcher",
-            "stars": 14513,
+            "stars": 14519,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "AGPL-3.0",
             "homepage_url": "https://romm.app"
@@ -2000,7 +2000,7 @@
                 "selfhost"
             ],
             "category": "game-launcher",
-            "stars": 2449,
+            "stars": 2453,
             "flags": [
                 "custom-description"
             ],
@@ -2018,9 +2018,9 @@
                 "cross"
             ],
             "category": "games",
-            "stars": 7764,
+            "stars": 7766,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": "https://endless-sky.github.io/"
@@ -2034,9 +2034,9 @@
                 "cross"
             ],
             "category": "games",
-            "stars": 13590,
+            "stars": 13596,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "http://cataclysmdda.org"
@@ -2051,7 +2051,7 @@
                 "android"
             ],
             "category": "games",
-            "stars": 11670,
+            "stars": 11673,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Kotlin",
@@ -2069,7 +2069,7 @@
             "category": "games",
             "stars": 7012,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "GPL-2.0",
             "homepage_url": "https://www.wesnoth.org/"
@@ -2083,9 +2083,9 @@
                 "cross"
             ],
             "category": "games",
-            "stars": 7720,
+            "stars": 7723,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "GPL-3.0",
             "homepage_url": "https://veloren.net"
@@ -2099,9 +2099,9 @@
                 "web-cloud"
             ],
             "category": "games",
-            "stars": 19038,
+            "stars": 19041,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Scala",
             "license": "AGPL-3.0",
             "homepage_url": "https://lichess.org"
@@ -2115,7 +2115,7 @@
                 "cross"
             ],
             "category": "games",
-            "stars": 17856,
+            "stars": 17864,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "C#",
@@ -2132,9 +2132,9 @@
                 "firefox"
             ],
             "category": "browser-extensions",
-            "stars": 69797,
+            "stars": 69827,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "JavaScript",
             "license": "GPL-3.0",
             "homepage_url": ""
@@ -2149,9 +2149,9 @@
                 "firefox"
             ],
             "category": "browser-extensions",
-            "stars": 22634,
+            "stars": 22640,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://darkreader.org/"
@@ -2168,7 +2168,7 @@
             "category": "browser-extensions",
             "stars": 8367,
             "flags": [],
-            "last_commit": "11/22/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://chromewebstore.google.com/detail/page-assist-a-web-ui-for/jfgfiigpkhlkbnfnbobbkinehhfdhndo"
@@ -2182,7 +2182,7 @@
                 "n/a"
             ],
             "category": "neovim-extensions",
-            "stars": 7321,
+            "stars": 7320,
             "flags": [],
             "last_commit": "09/11/2026",
             "language": "Lua",
@@ -2198,7 +2198,7 @@
                 "n/a"
             ],
             "category": "neovim-extensions",
-            "stars": 3813,
+            "stars": 3814,
             "flags": [],
             "last_commit": "11/19/2026",
             "language": "Lua",
@@ -2214,7 +2214,7 @@
                 "n/a"
             ],
             "category": "neovim-extensions",
-            "stars": 7518,
+            "stars": 7517,
             "flags": [],
             "last_commit": "08/14/2026",
             "language": "Lua",
@@ -2246,9 +2246,9 @@
                 "cross"
             ],
             "category": "ide",
-            "stars": 15309,
+            "stars": 15311,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://neovide.dev"
@@ -2262,7 +2262,7 @@
                 "n/a"
             ],
             "category": "neovim-extensions",
-            "stars": 21798,
+            "stars": 21803,
             "flags": [],
             "last_commit": "06/29/2026",
             "language": "Lua",
@@ -2278,7 +2278,7 @@
                 "cross"
             ],
             "category": "browser",
-            "stars": 46051,
+            "stars": 46056,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C++",
@@ -2294,7 +2294,7 @@
                 "cross"
             ],
             "category": "browser",
-            "stars": 24328,
+            "stars": 24340,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": null,
@@ -2310,9 +2310,9 @@
                 "cross"
             ],
             "category": "browser",
-            "stars": 8513,
+            "stars": 8512,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MPL-2.0",
             "homepage_url": "https://floorp.app"
@@ -2326,7 +2326,7 @@
                 "cross"
             ],
             "category": "browser",
-            "stars": 9268,
+            "stars": 9269,
             "flags": [],
             "last_commit": "11/16/2026",
             "language": "JavaScript",
@@ -2342,7 +2342,7 @@
                 "cross"
             ],
             "category": "browser",
-            "stars": 9079,
+            "stars": 9078,
             "flags": [],
             "last_commit": "08/21/2026",
             "language": "TypeScript",
@@ -2374,7 +2374,7 @@
                 "cross"
             ],
             "category": "download-manager",
-            "stars": 28090,
+            "stars": 28141,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Go",
@@ -2390,7 +2390,7 @@
                 "cross"
             ],
             "category": "download-manager",
-            "stars": 19597,
+            "stars": 19606,
             "flags": [],
             "last_commit": "11/16/2026",
             "language": "Kotlin",
@@ -2422,7 +2422,7 @@
                 "selfhost"
             ],
             "category": "download-manager",
-            "stars": 10958,
+            "stars": 10957,
             "flags": [],
             "last_commit": "10/26/2026",
             "language": "C++",
@@ -2438,7 +2438,7 @@
                 "selfhost"
             ],
             "category": "search-engine",
-            "stars": 38343,
+            "stars": 38351,
             "flags": [],
             "last_commit": "09/01/2026",
             "language": "TypeScript",
@@ -2455,7 +2455,7 @@
                 "web-cloud"
             ],
             "category": "search-engine",
-            "stars": 11963,
+            "stars": 11965,
             "flags": [],
             "last_commit": "08/12/2026",
             "language": "TypeScript",
@@ -2471,7 +2471,7 @@
                 "cross"
             ],
             "category": "audio-editor",
-            "stars": 19203,
+            "stars": 19210,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C++",
@@ -2487,9 +2487,9 @@
                 "cross"
             ],
             "category": "audio-editor",
-            "stars": 4664,
+            "stars": 4668,
             "flags": [],
-            "last_commit": "11/16/2026",
+            "last_commit": "11/29/2026",
             "language": "C#",
             "license": "MIT",
             "homepage_url": "http://www.openutau.com"
@@ -2503,7 +2503,7 @@
                 "cross"
             ],
             "category": "audio-player",
-            "stars": 51009,
+            "stars": 51030,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Kotlin",
@@ -2520,7 +2520,7 @@
                 "selfhost"
             ],
             "category": "audio-player",
-            "stars": 10514,
+            "stars": 10521,
             "flags": [],
             "last_commit": "11/21/2026",
             "language": "TypeScript",
@@ -2553,9 +2553,9 @@
                 "selfhost"
             ],
             "category": "audio-player",
-            "stars": 24995,
+            "stars": 25036,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "GPL-3.0",
             "homepage_url": "https://www.navidrome.org"
@@ -2569,9 +2569,9 @@
                 "web-cloud"
             ],
             "category": "graphics",
-            "stars": 28064,
+            "stars": 28070,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": "https://graphite.art"
@@ -2585,9 +2585,9 @@
                 "cross"
             ],
             "category": "graphics",
-            "stars": 35846,
+            "stars": 35865,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "LGPL-2.1",
             "homepage_url": "https://www.freecad.org"
@@ -2601,7 +2601,7 @@
                 "cross"
             ],
             "category": "graphics",
-            "stars": 22640,
+            "stars": 22760,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C++",
@@ -2633,9 +2633,9 @@
                 "cross"
             ],
             "category": "image-editing",
-            "stars": 13520,
+            "stars": 13525,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C",
             "license": "GPL-3.0",
             "homepage_url": "https://www.darktable.org"
@@ -2649,7 +2649,7 @@
                 "cross"
             ],
             "category": "image-editing",
-            "stars": 4314,
+            "stars": 4315,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "C++",
@@ -2665,9 +2665,9 @@
                 "web-cloud"
             ],
             "category": "graphics",
-            "stars": 62845,
+            "stars": 62873,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Clojure",
             "license": "MPL-2.0",
             "homepage_url": "https://penpot.app"
@@ -2681,9 +2681,9 @@
                 "cross"
             ],
             "category": "graphics",
-            "stars": 10755,
+            "stars": 10760,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "https://www.openscad.org"
@@ -2697,7 +2697,7 @@
                 "cross"
             ],
             "category": "graphics",
-            "stars": 6183,
+            "stars": 6186,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -2713,9 +2713,9 @@
                 "cross"
             ],
             "category": "graphics",
-            "stars": 10825,
+            "stars": 10836,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": "https://invent.kde.org/graphics/krita"
@@ -2729,9 +2729,9 @@
                 "cross"
             ],
             "category": "image-processing",
-            "stars": 53351,
+            "stars": 53380,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://upscayl.org"
@@ -2745,7 +2745,7 @@
                 "cross"
             ],
             "category": "image-processing",
-            "stars": 6204,
+            "stars": 6207,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": "Python",
@@ -2763,7 +2763,7 @@
                 "cross"
             ],
             "category": "media-downloader",
-            "stars": 211248,
+            "stars": 211449,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Python",
@@ -2779,9 +2779,9 @@
                 "cross"
             ],
             "category": "media-downloader",
-            "stars": 16820,
+            "stars": 16826,
             "flags": [],
-            "last_commit": "11/06/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "MIT",
             "homepage_url": "https://github.com/Tyrrrz/YoutubeDownloader/releases"
@@ -2795,7 +2795,7 @@
                 "web-cloud"
             ],
             "category": "media-downloader",
-            "stars": 47474,
+            "stars": 47592,
             "flags": [],
             "last_commit": "04/06/2026",
             "language": "Svelte",
@@ -2811,9 +2811,9 @@
                 "cross"
             ],
             "category": "screen-recording",
-            "stars": 80167,
+            "stars": 80189,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C",
             "license": "GPL-2.0",
             "homepage_url": "https://obsproject.com"
@@ -2827,9 +2827,9 @@
                 "windows"
             ],
             "category": "screen-recording",
-            "stars": 41435,
+            "stars": 41481,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "C#",
             "license": "GPL-3.0",
             "homepage_url": "https://getsharex.com"
@@ -2843,9 +2843,9 @@
                 "cross"
             ],
             "category": "screen-recording",
-            "stars": 25713,
+            "stars": 25750,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "NOASSERTION",
             "homepage_url": "https://cap.so"
@@ -2859,7 +2859,7 @@
                 "cross"
             ],
             "category": "screen-recording",
-            "stars": 31754,
+            "stars": 31756,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "C++",
@@ -2875,9 +2875,9 @@
                 "cross"
             ],
             "category": "video-editing",
-            "stars": 6206,
+            "stars": 6215,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": "https://invent.kde.org/multimedia/kdenlive"
@@ -2891,7 +2891,7 @@
                 "cross"
             ],
             "category": "video-editing",
-            "stars": 15819,
+            "stars": 15824,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "C++",
@@ -2923,7 +2923,7 @@
                 "cross"
             ],
             "category": "video-editing",
-            "stars": 46491,
+            "stars": 46522,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "TypeScript",
@@ -2939,9 +2939,9 @@
                 "cross"
             ],
             "category": "video-editing",
-            "stars": 5780,
+            "stars": 5784,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-2.0",
             "homepage_url": "http://NatronGitHub.github.io"
@@ -2955,9 +2955,9 @@
                 "cross"
             ],
             "category": "video-player",
-            "stars": 38329,
+            "stars": 38347,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "C",
             "license": "NOASSERTION",
             "homepage_url": "https://mpv.io"
@@ -2971,9 +2971,9 @@
                 "macos"
             ],
             "category": "video-player",
-            "stars": 47332,
+            "stars": 47354,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Swift",
             "license": "GPL-3.0",
             "homepage_url": "https://iina.io"
@@ -2987,7 +2987,7 @@
                 "cross"
             ],
             "category": "video-player",
-            "stars": 20623,
+            "stars": 20631,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C",
@@ -3003,7 +3003,7 @@
                 "cross"
             ],
             "category": "video-transcoder",
-            "stars": 25162,
+            "stars": 25165,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C",
@@ -3019,9 +3019,9 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 13374,
+            "stars": 13382,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://docs.seerr.dev"
@@ -3036,9 +3036,9 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 3234,
+            "stars": 3238,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/28/2026",
             "language": "Go",
             "license": "GPL-2.0",
             "homepage_url": "https://autobrr.com/introduction"
@@ -3054,7 +3054,7 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 4951,
+            "stars": 4950,
             "flags": [],
             "last_commit": "02/15/2026",
             "language": "TypeScript",
@@ -3071,7 +3071,7 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 17873,
+            "stars": 17885,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "C#",
@@ -3088,9 +3088,9 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 7674,
+            "stars": 7684,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "GPL-3.0",
             "homepage_url": "https://prowlarr.com"
@@ -3105,9 +3105,9 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 14899,
+            "stars": 14907,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "GPL-3.0",
             "homepage_url": "https://radarr.video"
@@ -3122,9 +3122,9 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 5859,
+            "stars": 5862,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "GPL-3.0",
             "homepage_url": "http://lidarr.audio/"
@@ -3139,9 +3139,9 @@
                 "selfhost"
             ],
             "category": "arr",
-            "stars": 4453,
+            "stars": 4455,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "https://www.bazarr.media"
@@ -3155,9 +3155,9 @@
                 "linux"
             ],
             "category": "dashboard",
-            "stars": 15435,
+            "stars": 15440,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "LGPL-2.1",
             "homepage_url": "http://www.cockpit-project.org/"
@@ -3171,7 +3171,7 @@
                 "selfhost"
             ],
             "category": "dashboard",
-            "stars": 38406,
+            "stars": 38416,
             "flags": [],
             "last_commit": "11/07/2026",
             "language": "Go",
@@ -3187,7 +3187,7 @@
                 "selfhost"
             ],
             "category": "dashboard",
-            "stars": 27088,
+            "stars": 27099,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Vue",
@@ -3203,9 +3203,9 @@
                 "selfhost"
             ],
             "category": "dashboard",
-            "stars": 33851,
+            "stars": 33865,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "JavaScript",
             "license": "GPL-3.0",
             "homepage_url": "https://gethomepage.dev"
@@ -3219,7 +3219,7 @@
                 "selfhost"
             ],
             "category": "dashboard",
-            "stars": 3759,
+            "stars": 3758,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "TypeScript",
@@ -3235,7 +3235,7 @@
                 "selfhost"
             ],
             "category": "dashboard",
-            "stars": 9430,
+            "stars": 9428,
             "flags": [],
             "last_commit": "10/29/2026",
             "language": "PHP",
@@ -3251,7 +3251,7 @@
                 "selfhost"
             ],
             "category": "dashboard",
-            "stars": 11765,
+            "stars": 11771,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Vue",
@@ -3268,9 +3268,9 @@
                 "selfhost"
             ],
             "category": "home-automation",
-            "stars": 92516,
+            "stars": 92512,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "Apache-2.0",
             "homepage_url": "https://www.home-assistant.io"
@@ -3316,9 +3316,9 @@
                 "selfhost"
             ],
             "category": "home-automation",
-            "stars": 12192,
+            "stars": 12202,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "https://esphome.io/"
@@ -3332,9 +3332,9 @@
                 "selfhost"
             ],
             "category": "home-server",
-            "stars": 9753,
+            "stars": 9752,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "GPL-3.0",
             "homepage_url": "https://www.runtipi.io/"
@@ -3348,7 +3348,7 @@
                 "linux"
             ],
             "category": "home-server",
-            "stars": 15210,
+            "stars": 15209,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -3364,7 +3364,7 @@
                 "linux"
             ],
             "category": "home-server",
-            "stars": 37751,
+            "stars": 37752,
             "flags": [],
             "last_commit": "11/17/2026",
             "language": "Go",
@@ -3380,7 +3380,7 @@
                 "selfhost"
             ],
             "category": "home-server",
-            "stars": 6204,
+            "stars": 6203,
             "flags": [],
             "last_commit": "11/12/2026",
             "language": "Go",
@@ -3396,7 +3396,7 @@
                 "selfhost"
             ],
             "category": "home-server",
-            "stars": 7083,
+            "stars": 7082,
             "flags": [],
             "last_commit": "11/19/2026",
             "language": "JavaScript",
@@ -3412,9 +3412,9 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 120289,
+            "stars": 120388,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://immich.app"
@@ -3428,9 +3428,9 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 40486,
+            "stars": 40488,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Go",
             "license": "NOASSERTION",
             "homepage_url": "https://www.photoprism.app"
@@ -3444,7 +3444,7 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 59842,
+            "stars": 59868,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C#",
@@ -3460,9 +3460,9 @@
                 "web-cloud"
             ],
             "category": "media-management",
-            "stars": 30586,
+            "stars": 30621,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Dart",
             "license": "AGPL-3.0",
             "homepage_url": "https://ente.com"
@@ -3477,9 +3477,9 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 21561,
+            "stars": 21566,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "https://kodi.tv/"
@@ -3495,9 +3495,9 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 15143,
+            "stars": 15159,
             "flags": [],
-            "last_commit": "11/19/2026",
+            "last_commit": "11/28/2026",
             "language": "JavaScript",
             "license": "GPL-3.0",
             "homepage_url": "https://audiobookshelf.org"
@@ -3513,7 +3513,7 @@
             "category": "media-management",
             "stars": 3889,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Vue",
             "license": "AGPL-3.0",
             "homepage_url": "https://memories.gallery"
@@ -3559,9 +3559,9 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 12195,
+            "stars": 12202,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "GPL-3.0",
             "homepage_url": "http://www.kavitareader.com"
@@ -3591,9 +3591,9 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 18631,
+            "stars": 18632,
             "flags": [],
-            "last_commit": "11/22/2026",
+            "last_commit": "11/28/2026",
             "language": "Fluent",
             "license": "GPL-3.0",
             "homepage_url": ""
@@ -3607,7 +3607,7 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 4339,
+            "stars": 4338,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "PHP",
@@ -3623,9 +3623,9 @@
                 "selfhost"
             ],
             "category": "surveillance",
-            "stars": 6065,
+            "stars": 6064,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://scrypted.app"
@@ -3639,9 +3639,9 @@
                 "selfhost"
             ],
             "category": "surveillance",
-            "stars": 37987,
+            "stars": 38008,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://frigate.video"
@@ -3657,7 +3657,7 @@
             "category": "surveillance",
             "stars": 6002,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "PHP",
             "license": "GPL-2.0",
             "homepage_url": "http://www.zoneminder.com/"
@@ -3671,7 +3671,7 @@
                 "windows"
             ],
             "category": "windows",
-            "stars": 27299,
+            "stars": 27318,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C#",
@@ -3687,9 +3687,9 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 11490,
+            "stars": 11497,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Swift",
             "license": "GPL-3.0",
             "homepage_url": "https://theboring.name/"
@@ -3705,7 +3705,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 30121,
+            "stars": 30127,
             "flags": [],
             "last_commit": "10/06/2026",
             "language": "Swift",
@@ -3714,16 +3714,16 @@
         },
         {
             "name": "Cork",
-            "description": "[NO AI] Fast GUI for Homebrew written in SwiftUI",
+            "description": "Fast GUI for Homebrew written in SwiftUI - NO AI",
             "repo_url": "https://github.com/buresdv/Cork",
             "tags": [],
             "platforms": [
                 "macos"
             ],
             "category": "macos",
-            "stars": 4740,
+            "stars": 4741,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "Swift",
             "license": "NOASSERTION",
             "homepage_url": "https://corkmac.app"
@@ -3737,7 +3737,7 @@
                 "cross"
             ],
             "category": "macos",
-            "stars": 7180,
+            "stars": 7185,
             "flags": [],
             "last_commit": "09/12/2026",
             "language": "Swift",
@@ -3753,7 +3753,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 7067,
+            "stars": 7069,
             "flags": [],
             "last_commit": "08/15/2026",
             "language": "Objective-C",
@@ -3769,7 +3769,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 16585,
+            "stars": 16589,
             "flags": [],
             "last_commit": "11/17/2026",
             "language": "Swift",
@@ -3785,7 +3785,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 12649,
+            "stars": 12655,
             "flags": [],
             "last_commit": "11/21/2026",
             "language": "C",
@@ -3801,7 +3801,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 4833,
+            "stars": 4834,
             "flags": [],
             "last_commit": "11/08/2026",
             "language": "Swift",
@@ -3817,7 +3817,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 5744,
+            "stars": 5746,
             "flags": [],
             "last_commit": "10/25/2026",
             "language": "Swift",
@@ -3833,7 +3833,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 7255,
+            "stars": 7265,
             "flags": [],
             "last_commit": "11/21/2026",
             "language": "Swift",
@@ -3849,9 +3849,9 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 6088,
+            "stars": 6087,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Swift",
             "license": "MIT",
             "homepage_url": "https://onlyswitch.click/"
@@ -3865,7 +3865,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 5420,
+            "stars": 5422,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Swift",
@@ -3897,7 +3897,7 @@
                 "linux"
             ],
             "category": "linux",
-            "stars": 1828,
+            "stars": 1827,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "JavaScript",
@@ -3913,7 +3913,7 @@
                 "linux"
             ],
             "category": "linux",
-            "stars": 1411,
+            "stars": 1412,
             "flags": [],
             "last_commit": "11/21/2026",
             "language": "C",
@@ -3929,9 +3929,9 @@
                 "n/a"
             ],
             "category": "operating-system",
-            "stars": 44288,
+            "stars": 44292,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://puter.com"
@@ -3945,7 +3945,7 @@
                 "n/a"
             ],
             "category": "operating-system",
-            "stars": 12639,
+            "stars": 12640,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "TypeScript",
@@ -3961,7 +3961,7 @@
                 "n/a"
             ],
             "category": "operating-system",
-            "stars": 7118,
+            "stars": 7120,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "PHP",
@@ -4011,7 +4011,7 @@
                 "selfhost"
             ],
             "category": "bookmark-manager",
-            "stars": 20548,
+            "stars": 20561,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "TypeScript",
@@ -4027,7 +4027,7 @@
                 "selfhost"
             ],
             "category": "bookmark-manager",
-            "stars": 11479,
+            "stars": 11481,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": "Python",
@@ -4043,7 +4043,7 @@
                 "selfhost"
             ],
             "category": "bookmark-manager",
-            "stars": 30894,
+            "stars": 30919,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -4059,7 +4059,7 @@
                 "selfhost"
             ],
             "category": "bookmark-manager",
-            "stars": 11884,
+            "stars": 11885,
             "flags": [],
             "last_commit": "10/26/2026",
             "language": "Go",
@@ -4075,9 +4075,9 @@
                 "selfhost"
             ],
             "category": "bookmark-manager",
-            "stars": 13070,
+            "stars": 13072,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "PHP",
             "license": "MIT",
             "homepage_url": "https://wallabag.org"
@@ -4110,9 +4110,9 @@
                 "selfhost"
             ],
             "category": "document-management",
-            "stars": 48730,
+            "stars": 48761,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "http://docs.paperless-ngx.com/"
@@ -4126,7 +4126,7 @@
                 "selfhost"
             ],
             "category": "document-management",
-            "stars": 5395,
+            "stars": 5398,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "TypeScript",
@@ -4142,7 +4142,7 @@
                 "selfhost"
             ],
             "category": "calendar",
-            "stars": 50441,
+            "stars": 50464,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": "TypeScript",
@@ -4160,9 +4160,9 @@
                 "selfhost"
             ],
             "category": "document-modifier",
-            "stars": 97627,
+            "stars": 97677,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://stirling.com"
@@ -4176,7 +4176,7 @@
                 "selfhost"
             ],
             "category": "document-modifier",
-            "stars": 19185,
+            "stars": 19192,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Ruby",
@@ -4194,7 +4194,7 @@
                 "cross"
             ],
             "category": "document-modifier",
-            "stars": 35420,
+            "stars": 35425,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -4211,7 +4211,7 @@
                 "web-cloud"
             ],
             "category": "document-modifier",
-            "stars": 15938,
+            "stars": 15950,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -4228,9 +4228,9 @@
                 "web-cloud"
             ],
             "category": "document-modifier",
-            "stars": 7361,
+            "stars": 7364,
             "flags": [],
-            "last_commit": "11/20/2026",
+            "last_commit": "11/28/2026",
             "language": "JavaScript",
             "license": "NOASSERTION",
             "homepage_url": "https://www.opensignlabs.com"
@@ -4244,7 +4244,7 @@
                 "selfhost"
             ],
             "category": "finance",
-            "stars": 54181,
+            "stars": 54182,
             "flags": [],
             "last_commit": "07/24/2025",
             "language": "Ruby",
@@ -4261,9 +4261,9 @@
                 "cross"
             ],
             "category": "finance",
-            "stars": 30506,
+            "stars": 30527,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://actualbudget.org"
@@ -4277,9 +4277,9 @@
                 "selfhost"
             ],
             "category": "finance",
-            "stars": 9791,
+            "stars": 9798,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://Ghostfol.io"
@@ -4293,9 +4293,9 @@
                 "selfhost"
             ],
             "category": "finance",
-            "stars": 8914,
+            "stars": 8919,
             "flags": [],
-            "last_commit": "11/20/2026",
+            "last_commit": "11/28/2026",
             "language": "PHP",
             "license": "GPL-3.0",
             "homepage_url": "https://wallosapp.com"
@@ -4309,9 +4309,9 @@
                 "selfhost"
             ],
             "category": "finance",
-            "stars": 25356,
+            "stars": 25365,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "PHP",
             "license": "AGPL-3.0",
             "homepage_url": "https://firefly-iii.org/"
@@ -4325,9 +4325,9 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 45733,
+            "stars": 45743,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Clojure",
             "license": "AGPL-3.0",
             "homepage_url": "https://logseq.com"
@@ -4341,7 +4341,7 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 9161,
+            "stars": 9163,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -4359,7 +4359,7 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 79682,
+            "stars": 79727,
             "flags": [],
             "last_commit": "11/15/2026",
             "language": "Dart",
@@ -4375,9 +4375,9 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 79566,
+            "stars": 80008,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://affine.pro"
@@ -4391,9 +4391,9 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 41402,
+            "stars": 41412,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://www.getoutline.com"
@@ -4407,9 +4407,9 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 47444,
+            "stars": 47450,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://b3log.org/siyuan"
@@ -4423,7 +4423,7 @@
                 "cross"
             ],
             "category": "knowledge-base",
-            "stars": 30115,
+            "stars": 30118,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -4439,7 +4439,7 @@
                 "vscode"
             ],
             "category": "knowledge-base",
-            "stars": 17505,
+            "stars": 17504,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -4456,7 +4456,7 @@
                 "web-cloud"
             ],
             "category": "project-management",
-            "stars": 63294,
+            "stars": 63346,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -4490,7 +4490,7 @@
                 "web-cloud"
             ],
             "category": "project-management",
-            "stars": 28218,
+            "stars": 28220,
             "flags": [],
             "last_commit": "11/09/2026",
             "language": "TypeScript",
@@ -4506,9 +4506,9 @@
                 "selfhost"
             ],
             "category": "project-management",
-            "stars": 17805,
+            "stars": 17836,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Ruby",
             "license": "GPL-3.0",
             "homepage_url": "https://www.openproject.org"
@@ -4522,7 +4522,7 @@
                 "selfhost"
             ],
             "category": "project-management",
-            "stars": 12154,
+            "stars": 12158,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "PHP",
@@ -4538,9 +4538,9 @@
                 "cross"
             ],
             "category": "task-management",
-            "stars": 24147,
+            "stars": 24167,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "http://super-productivity.com?ref=github"
@@ -4556,7 +4556,7 @@
                 "selfhost"
             ],
             "category": "task-management",
-            "stars": 12718,
+            "stars": 12719,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "JavaScript",
@@ -4573,7 +4573,7 @@
                 "web-cloud"
             ],
             "category": "time-management",
-            "stars": 9152,
+            "stars": 9154,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "PHP",
@@ -4590,7 +4590,7 @@
                 "android"
             ],
             "category": "time-management",
-            "stars": 19867,
+            "stars": 19876,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "Python",
@@ -4606,7 +4606,7 @@
                 "selfhost"
             ],
             "category": "ad-blocker",
-            "stars": 7257,
+            "stars": 7261,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -4626,7 +4626,7 @@
                 "firefox"
             ],
             "category": "ad-blocker",
-            "stars": 38900,
+            "stars": 38926,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -4642,9 +4642,9 @@
                 "selfhost"
             ],
             "category": "ad-blocker",
-            "stars": 62264,
+            "stars": 62274,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/28/2026",
             "language": "Shell",
             "license": "NOASSERTION",
             "homepage_url": "https://pi-hole.net"
@@ -4659,7 +4659,7 @@
                 "selfhost"
             ],
             "category": "antivirus",
-            "stars": 7759,
+            "stars": 7762,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "C",
@@ -4691,9 +4691,9 @@
                 "selfhost"
             ],
             "category": "authentication",
-            "stars": 29757,
+            "stars": 29762,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "Apache-2.0",
             "homepage_url": "https://www.authelia.com"
@@ -4707,9 +4707,9 @@
                 "selfhost"
             ],
             "category": "vpn",
-            "stars": 39762,
+            "stars": 39829,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "BSD-3-Clause",
             "homepage_url": "https://tailscale.com"
@@ -4723,7 +4723,7 @@
                 "android"
             ],
             "category": "authentication",
-            "stars": 13655,
+            "stars": 13666,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Java",
@@ -4739,7 +4739,7 @@
                 "selfhost"
             ],
             "category": "firewall",
-            "stars": 11331,
+            "stars": 11332,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -4755,7 +4755,7 @@
                 "selfhost"
             ],
             "category": "firewall",
-            "stars": 23470,
+            "stars": 23485,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Go",
@@ -4776,7 +4776,7 @@
                 "firefox"
             ],
             "category": "password-manager",
-            "stars": 20743,
+            "stars": 20753,
             "flags": [
                 "custom-description"
             ],
@@ -4794,9 +4794,9 @@
                 "cross"
             ],
             "category": "password-manager",
-            "stars": 30239,
+            "stars": 30259,
             "flags": [],
-            "last_commit": "11/24/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "https://keepassxc.org/"
@@ -4810,7 +4810,7 @@
                 "selfhost"
             ],
             "category": "password-manager",
-            "stars": 71738,
+            "stars": 71787,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "Rust",
@@ -4852,7 +4852,7 @@
                 "firefox"
             ],
             "category": "password-manager",
-            "stars": 6253,
+            "stars": 6254,
             "flags": [],
             "last_commit": "11/12/2026",
             "language": "PHP",
@@ -4870,7 +4870,7 @@
                 "cross"
             ],
             "category": "vpn",
-            "stars": 16154,
+            "stars": 16166,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C++",
@@ -4886,9 +4886,9 @@
                 "cross"
             ],
             "category": "vpn",
-            "stars": 31337,
+            "stars": 31365,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Go",
             "license": "NOASSERTION",
             "homepage_url": "https://netbird.io"
@@ -4904,7 +4904,7 @@
                 "cross"
             ],
             "category": "vpn",
-            "stars": 4364,
+            "stars": 4366,
             "flags": [],
             "last_commit": "11/17/2026",
             "language": "Kotlin",
@@ -4922,7 +4922,7 @@
                 "cross"
             ],
             "category": "shell",
-            "stars": 34562,
+            "stars": 34565,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Rust",
@@ -4940,9 +4940,9 @@
                 "cross"
             ],
             "category": "shell",
-            "stars": 9710,
+            "stars": 9708,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "NOASSERTION",
             "homepage_url": "http://xon.sh"
@@ -4958,9 +4958,9 @@
                 "cross"
             ],
             "category": "shell",
-            "stars": 41140,
+            "stars": 41166,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://www.nushell.sh/"
@@ -4974,9 +4974,9 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 35891,
+            "stars": 35901,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "https://sw.kovidgoyal.net/kitty/"
@@ -4990,9 +4990,9 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 29719,
+            "stars": 29729,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "NOASSERTION",
             "homepage_url": "https://wezterm.org/"
@@ -5006,7 +5006,7 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 22751,
+            "stars": 22757,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Go",
@@ -5022,7 +5022,7 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 66334,
+            "stars": 66361,
             "flags": [],
             "last_commit": "11/18/2026",
             "language": "Rust",
@@ -5038,7 +5038,7 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 75619,
+            "stars": 75628,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -5054,9 +5054,9 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 7772,
+            "stars": 7773,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://rioterm.com"
@@ -5072,7 +5072,7 @@
                 "cross"
             ],
             "category": "terminal-multiplexer",
-            "stars": 36319,
+            "stars": 36334,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Rust",
@@ -5090,9 +5090,9 @@
                 "cross"
             ],
             "category": "terminal-multiplexer",
-            "stars": 50597,
+            "stars": 50675,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C",
             "license": "ISC",
             "homepage_url": ""
@@ -5108,7 +5108,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 32682,
+            "stars": 32696,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -5117,7 +5117,7 @@
         },
         {
             "name": "Oh My Zsh",
-            "description": "\ud83d\ude43   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+            "description": "\ud83d\ude43 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
             "repo_url": "https://github.com/ohmyzsh/ohmyzsh",
             "tags": [
                 "cli"
@@ -5126,7 +5126,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 190877,
+            "stars": 190875,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Shell",
@@ -5144,7 +5144,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 7834,
+            "stars": 7833,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Rust",
@@ -5162,7 +5162,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 40813,
+            "stars": 40844,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "Rust",
@@ -5180,7 +5180,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 36234,
+            "stars": 36232,
             "flags": [],
             "last_commit": "06/24/2025",
             "language": "Shell",
@@ -5198,7 +5198,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 12328,
+            "stars": 12329,
             "flags": [],
             "last_commit": "07/02/2026",
             "language": "Python",
@@ -5215,9 +5215,9 @@
                 "web-cloud"
             ],
             "category": "document-editor",
-            "stars": 18640,
+            "stars": 18638,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://etherpad.org"
@@ -5231,9 +5231,9 @@
                 "cross"
             ],
             "category": "markdown-editor",
-            "stars": 13972,
+            "stars": 13971,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "GPL-3.0",
             "homepage_url": "https://www.zettlr.com"
@@ -5247,9 +5247,9 @@
                 "selfhost"
             ],
             "category": "markdown-editor",
-            "stars": 7532,
+            "stars": 7533,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://hedgedoc.org"
@@ -5263,9 +5263,9 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 57382,
+            "stars": 57408,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://joplinapp.org"
@@ -5279,9 +5279,9 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 14979,
+            "stars": 14980,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "GPL-3.0",
             "homepage_url": "https://notesnook.com/"
@@ -5297,7 +5297,7 @@
                 "android"
             ],
             "category": "note-taking",
-            "stars": 6739,
+            "stars": 6741,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -5331,7 +5331,7 @@
                 "plugin"
             ],
             "category": "note-taking",
-            "stars": 8490,
+            "stars": 8489,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -5347,9 +5347,9 @@
                 "selfhost"
             ],
             "category": "note-taking",
-            "stars": 64756,
+            "stars": 64772,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": "https://usememos.com"
@@ -5363,7 +5363,7 @@
                 "selfhost"
             ],
             "category": "note-taking",
-            "stars": 11255,
+            "stars": 11258,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "TypeScript",
@@ -5379,9 +5379,9 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 11919,
+            "stars": 11922,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "GPL-3.0",
             "homepage_url": "https://rnote.flxzt.net"
@@ -5395,9 +5395,9 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 6658,
+            "stars": 6665,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://silverbullet.md"
@@ -5411,7 +5411,7 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 8525,
+            "stars": 8524,
             "flags": [],
             "last_commit": "05/13/2025",
             "language": "JavaScript",
@@ -5427,9 +5427,9 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 13072,
+            "stars": 13074,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "LGPL-3.0",
             "homepage_url": "https://docs.vnote.fun"
@@ -5463,7 +5463,7 @@
                 "cross"
             ],
             "category": "note-taking",
-            "stars": 7367,
+            "stars": 7366,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Python",
@@ -5479,7 +5479,7 @@
                 "cross"
             ],
             "category": "office-suite",
-            "stars": 5828,
+            "stars": 5833,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": null,
@@ -5495,9 +5495,9 @@
                 "cross"
             ],
             "category": "office-suite",
-            "stars": 4715,
+            "stars": 4719,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": "https://www.libreoffice.org/"
@@ -5511,7 +5511,7 @@
                 "selfhost"
             ],
             "category": "office-suite",
-            "stars": 8108,
+            "stars": 8112,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "JavaScript",
@@ -5527,7 +5527,7 @@
                 "vscode"
             ],
             "category": "proofreading",
-            "stars": 18016,
+            "stars": 18027,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -5560,7 +5560,7 @@
                 "cross"
             ],
             "category": "proofreading",
-            "stars": 2547,
+            "stars": 2548,
             "flags": [],
             "last_commit": "08/19/2026",
             "language": "Swift",
@@ -5579,7 +5579,7 @@
             "category": "spreadsheet",
             "stars": 12140,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://www.getgrist.com"
@@ -5593,7 +5593,7 @@
                 "web-cloud"
             ],
             "category": "text-editor",
-            "stars": 47384,
+            "stars": 47383,
             "flags": [],
             "last_commit": "07/25/2025",
             "language": "TypeScript",
@@ -5609,7 +5609,7 @@
                 "macos"
             ],
             "category": "text-editor",
-            "stars": 8720,
+            "stars": 8727,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Swift",
@@ -5627,9 +5627,9 @@
                 "cross"
             ],
             "category": "text-editor",
-            "stars": 29991,
+            "stars": 30004,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": "https://micro-editor.github.io"
@@ -5643,7 +5643,7 @@
                 "windows"
             ],
             "category": "text-editor",
-            "stars": 10378,
+            "stars": 10379,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C#",
@@ -5661,7 +5661,7 @@
                 "cross"
             ],
             "category": "text-editor",
-            "stars": 11158,
+            "stars": 11161,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "C++",
@@ -5677,9 +5677,9 @@
                 "cross"
             ],
             "category": "text-editor",
-            "stars": 6570,
+            "stars": 6574,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Lua",
             "license": "MIT",
             "homepage_url": "https://lite-xl.com"
@@ -5695,7 +5695,7 @@
             "category": "text-editor",
             "stars": 5261,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Emacs Lisp",
             "license": "GPL-3.0",
             "homepage_url": "http://www.gnu.org/software/emacs/"
@@ -5709,9 +5709,9 @@
                 "cross"
             ],
             "category": "text-editor",
-            "stars": 14830,
+            "stars": 14834,
             "flags": [],
-            "last_commit": "11/24/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": ""
@@ -5725,9 +5725,9 @@
                 "selfhost"
             ],
             "category": "wiki",
-            "stars": 5238,
+            "stars": 5241,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "PHP",
             "license": "NOASSERTION",
             "homepage_url": "https://www.mediawiki.org"
@@ -5741,9 +5741,9 @@
                 "selfhost"
             ],
             "category": "wiki",
-            "stars": 29406,
+            "stars": 29407,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://js.wiki"
@@ -5759,7 +5759,7 @@
             "category": "wiki",
             "stars": 19157,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "PHP",
             "license": "MIT",
             "homepage_url": "https://codeberg.org/bookstack/bookstack"
@@ -5775,7 +5775,7 @@
                 "cross"
             ],
             "category": "automation",
-            "stars": 71569,
+            "stars": 71563,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Python",
@@ -5791,7 +5791,7 @@
                 "macos"
             ],
             "category": "automation",
-            "stars": 16496,
+            "stars": 16499,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "Objective-C",
@@ -5807,7 +5807,7 @@
                 "cross"
             ],
             "category": "automation",
-            "stars": 4190,
+            "stars": 4189,
             "flags": [],
             "last_commit": "12/05/2025",
             "language": "TypeScript",
@@ -5823,9 +5823,9 @@
                 "cross"
             ],
             "category": "automation",
-            "stars": 14470,
+            "stars": 14473,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": "https://semaphoreui.com"
@@ -5844,7 +5844,7 @@
             "category": "automation",
             "stars": 5882,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "JavaScript",
             "license": "NOASSERTION",
             "homepage_url": "http://cronicle.net"
@@ -5858,7 +5858,7 @@
                 "macos"
             ],
             "category": "cleaner",
-            "stars": 15208,
+            "stars": 15211,
             "flags": [],
             "last_commit": "06/22/2026",
             "language": "Swift",
@@ -5875,9 +5875,9 @@
                 "linux"
             ],
             "category": "cleaner",
-            "stars": 7630,
+            "stars": 7639,
             "flags": [],
-            "last_commit": "11/19/2026",
+            "last_commit": "11/28/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "https://www.bleachbit.org"
@@ -5891,7 +5891,7 @@
                 "macos"
             ],
             "category": "clipboard-manager",
-            "stars": 22505,
+            "stars": 22515,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "Swift",
@@ -5907,7 +5907,7 @@
                 "cross"
             ],
             "category": "clipboard-manager",
-            "stars": 5949,
+            "stars": 5950,
             "flags": [],
             "last_commit": "05/06/2026",
             "language": "C++",
@@ -5923,7 +5923,7 @@
                 "cross"
             ],
             "category": "clipboard-manager",
-            "stars": 12718,
+            "stars": 12723,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C++",
@@ -5939,7 +5939,7 @@
                 "cross"
             ],
             "category": "containers",
-            "stars": 24915,
+            "stars": 24923,
             "flags": [],
             "last_commit": "10/23/2026",
             "language": "TypeScript",
@@ -5957,7 +5957,7 @@
                 "cross"
             ],
             "category": "containers",
-            "stars": 31868,
+            "stars": 31870,
             "flags": [],
             "last_commit": "10/13/2026",
             "language": "Go",
@@ -5991,9 +5991,9 @@
                 "cross"
             ],
             "category": "dotfiles-manager",
-            "stars": 22392,
+            "stars": 22391,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": "https://www.chezmoi.io/"
@@ -6009,9 +6009,9 @@
                 "cross"
             ],
             "category": "file-manager",
-            "stars": 39629,
+            "stars": 39633,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": "https://spacedrive.com"
@@ -6025,7 +6025,7 @@
                 "windows"
             ],
             "category": "file-manager",
-            "stars": 46856,
+            "stars": 46867,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "C#",
@@ -6061,7 +6061,7 @@
                 "cross"
             ],
             "category": "file-manager",
-            "stars": 43704,
+            "stars": 43717,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "Rust",
@@ -6095,9 +6095,9 @@
                 "cross"
             ],
             "category": "file-manager",
-            "stars": 15731,
+            "stars": 15735,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "JavaScript",
             "license": "MIT",
             "homepage_url": "https://electerm.org"
@@ -6113,7 +6113,7 @@
                 "cross"
             ],
             "category": "file-manager",
-            "stars": 9607,
+            "stars": 9608,
             "flags": [],
             "last_commit": "11/19/2026",
             "language": "Go",
@@ -6145,7 +6145,7 @@
                 "selfhost"
             ],
             "category": "file-manager",
-            "stars": 14934,
+            "stars": 14937,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -6177,7 +6177,7 @@
                 "selfhost"
             ],
             "category": "file-manager",
-            "stars": 35830,
+            "stars": 35826,
             "flags": [],
             "last_commit": "07/31/2026",
             "language": "Go",
@@ -6195,7 +6195,7 @@
                 "cross"
             ],
             "category": "file-sharing",
-            "stars": 101218,
+            "stars": 101368,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Dart",
@@ -6211,7 +6211,7 @@
                 "cross"
             ],
             "category": "file-sharing",
-            "stars": 7250,
+            "stars": 7248,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -6227,7 +6227,7 @@
                 "web-cloud"
             ],
             "category": "file-sharing",
-            "stars": 11914,
+            "stars": 11917,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "JavaScript",
@@ -6243,9 +6243,9 @@
                 "macos"
             ],
             "category": "keyboard-manager",
-            "stars": 23180,
+            "stars": 23187,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "Unlicense",
             "homepage_url": "https://karabiner-elements.pqrs.org/"
@@ -6259,9 +6259,9 @@
                 "cross"
             ],
             "category": "keyboard-manager",
-            "stars": 8135,
+            "stars": 8140,
             "flags": [],
-            "last_commit": "11/19/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "LGPL-3.0",
             "homepage_url": ""
@@ -6275,7 +6275,7 @@
                 "cross"
             ],
             "category": "keyboard-manager",
-            "stars": 5107,
+            "stars": 5108,
             "flags": [],
             "last_commit": "06/15/2026",
             "language": "Haskell",
@@ -6307,7 +6307,7 @@
                 "macos"
             ],
             "category": "launcher",
-            "stars": 3229,
+            "stars": 3232,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "TypeScript",
@@ -6323,7 +6323,7 @@
                 "cross"
             ],
             "category": "launcher",
-            "stars": 6704,
+            "stars": 6705,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "TypeScript",
@@ -6339,7 +6339,7 @@
                 "cross"
             ],
             "category": "launcher",
-            "stars": 8015,
+            "stars": 8016,
             "flags": [],
             "last_commit": "11/03/2026",
             "language": "C++",
@@ -6371,9 +6371,9 @@
                 "cross"
             ],
             "category": "launcher",
-            "stars": 27709,
+            "stars": 27712,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "GPL-3.0",
             "homepage_url": "https://woxlauncher.com"
@@ -6390,9 +6390,9 @@
                 "linux"
             ],
             "category": "package-manager",
-            "stars": 50462,
+            "stars": 50472,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Ruby",
             "license": "BSD-2-Clause",
             "homepage_url": "https://brew.sh"
@@ -6422,9 +6422,9 @@
                 "cross"
             ],
             "category": "package-manager",
-            "stars": 18086,
+            "stars": 18095,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "LGPL-2.1",
             "homepage_url": "https://nixos.org/"
@@ -6438,7 +6438,7 @@
                 "cross"
             ],
             "category": "package-manager",
-            "stars": 5182,
+            "stars": 5183,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -6454,7 +6454,7 @@
                 "cross"
             ],
             "category": "remote-desktop",
-            "stars": 131879,
+            "stars": 131981,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -6470,9 +6470,9 @@
                 "macos"
             ],
             "category": "system-monitoring",
-            "stars": 43715,
+            "stars": 43729,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Swift",
             "license": "MIT",
             "homepage_url": "https://mac-stats.com"
@@ -6486,7 +6486,7 @@
                 "linux"
             ],
             "category": "system-monitoring",
-            "stars": 2230,
+            "stars": 2232,
             "flags": [],
             "last_commit": "10/18/2026",
             "language": "JavaScript",
@@ -6504,9 +6504,9 @@
                 "cross"
             ],
             "category": "system-monitoring",
-            "stars": 14322,
+            "stars": 14343,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://bottom.pages.dev"
@@ -6520,7 +6520,7 @@
                 "macos"
             ],
             "category": "system",
-            "stars": 19407,
+            "stars": 19412,
             "flags": [],
             "last_commit": "06/10/2026",
             "language": "C++",
@@ -6537,7 +6537,7 @@
                 "linux"
             ],
             "category": "tools",
-            "stars": 35587,
+            "stars": 35618,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Fluent",
@@ -6553,7 +6553,7 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 34783,
+            "stars": 34786,
             "flags": [],
             "last_commit": "10/23/2026",
             "language": "TypeScript",
@@ -6569,7 +6569,7 @@
                 "macos"
             ],
             "category": "tools",
-            "stars": 34867,
+            "stars": 34888,
             "flags": [],
             "last_commit": "10/14/2026",
             "language": "Swift",
@@ -6585,7 +6585,7 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 4735,
+            "stars": 4740,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C++",
@@ -6603,7 +6603,7 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 10788,
+            "stars": 10792,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "TypeScript",
@@ -6621,7 +6621,7 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 9951,
+            "stars": 9952,
             "flags": [],
             "last_commit": "09/17/2026",
             "language": "Rust",
@@ -6639,7 +6639,7 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 45230,
+            "stars": 45271,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -6655,7 +6655,7 @@
                 "macos"
             ],
             "category": "version-manager",
-            "stars": 8662,
+            "stars": 8660,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Swift",
@@ -6673,7 +6673,7 @@
                 "cross"
             ],
             "category": "version-manager",
-            "stars": 16753,
+            "stars": 16755,
             "flags": [],
             "last_commit": "07/14/2026",
             "language": "Shell",
@@ -6691,9 +6691,9 @@
                 "cross"
             ],
             "category": "version-manager",
-            "stars": 45186,
+            "stars": 45188,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Shell",
             "license": "MIT",
             "homepage_url": ""
@@ -6709,9 +6709,9 @@
                 "cross"
             ],
             "category": "version-manager",
-            "stars": 96272,
+            "stars": 96263,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Shell",
             "license": "MIT",
             "homepage_url": ""
@@ -6727,9 +6727,9 @@
                 "cross"
             ],
             "category": "version-manager",
-            "stars": 36585,
+            "stars": 36607,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://mise.jdx.dev"
@@ -6745,7 +6745,7 @@
                 "cross"
             ],
             "category": "version-manager",
-            "stars": 25632,
+            "stars": 25630,
             "flags": [],
             "last_commit": "11/11/2026",
             "language": "Go",
@@ -6763,9 +6763,9 @@
                 "cross"
             ],
             "category": "version-manager",
-            "stars": 4021,
+            "stars": 4020,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "Apache-2.0",
             "homepage_url": "https://vfox.dev"
@@ -6779,7 +6779,7 @@
                 "macos"
             ],
             "category": "virtual-machine",
-            "stars": 37106,
+            "stars": 37117,
             "flags": [],
             "last_commit": "11/18/2026",
             "language": "Swift",
@@ -6795,7 +6795,7 @@
                 "macos"
             ],
             "category": "virtual-machine",
-            "stars": 9063,
+            "stars": 9072,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Swift",
@@ -6812,7 +6812,7 @@
                 "linux"
             ],
             "category": "virtual-machine",
-            "stars": 22498,
+            "stars": 22503,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -6829,9 +6829,9 @@
                 "linux"
             ],
             "category": "virtual-machine",
-            "stars": 16817,
+            "stars": 16819,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Shell",
             "license": "MIT",
             "homepage_url": ""
@@ -6845,7 +6845,7 @@
                 "macos"
             ],
             "category": "window-management",
-            "stars": 30357,
+            "stars": 30362,
             "flags": [],
             "last_commit": "11/20/2026",
             "language": "Swift",
@@ -6861,7 +6861,7 @@
                 "macos"
             ],
             "category": "window-management",
-            "stars": 12040,
+            "stars": 12047,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Swift",
@@ -6877,9 +6877,9 @@
                 "macos"
             ],
             "category": "window-management",
-            "stars": 23987,
+            "stars": 23989,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Swift",
             "license": "MIT",
             "homepage_url": "https://nikitabobko.github.io/AeroSpace/guide"
@@ -6893,7 +6893,7 @@
                 "macos"
             ],
             "category": "window-management",
-            "stars": 16345,
+            "stars": 16348,
             "flags": [],
             "last_commit": "11/22/2026",
             "language": "Swift",
@@ -6909,9 +6909,9 @@
                 "linux"
             ],
             "category": "other",
-            "stars": 64251,
+            "stars": 64257,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://comma.ai/openpilot"
@@ -6925,9 +6925,9 @@
                 "selfhost"
             ],
             "category": "other",
-            "stars": 14028,
+            "stars": 14041,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "AGPL-3.0",
             "homepage_url": "https://docs.mealie.io"
@@ -6942,7 +6942,7 @@
                 "selfhost"
             ],
             "category": "other",
-            "stars": 9713,
+            "stars": 9718,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": "Blade",
@@ -6974,7 +6974,7 @@
                 "macos"
             ],
             "category": "window-management",
-            "stars": 29877,
+            "stars": 29874,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "C",
@@ -6990,9 +6990,9 @@
                 "cross"
             ],
             "category": "ide",
-            "stars": 3086,
+            "stars": 3085,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "",
             "homepage_url": ""
@@ -7006,7 +7006,7 @@
                 "selfhost"
             ],
             "category": "git-hosting",
-            "stars": 48012,
+            "stars": 48014,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Go",
@@ -7022,9 +7022,9 @@
                 "selfhost"
             ],
             "category": "git-hosting",
-            "stars": 59327,
+            "stars": 59349,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": "https://gitea.com"
@@ -7039,7 +7039,7 @@
                 "web-cloud"
             ],
             "category": "git-hosting",
-            "stars": 24568,
+            "stars": 24570,
             "flags": [],
             "last_commit": "10/23/2026",
             "language": "Ruby",
@@ -7056,7 +7056,7 @@
                 "web-cloud"
             ],
             "category": "model-tools",
-            "stars": 15704,
+            "stars": 15703,
             "flags": [],
             "last_commit": "09/30/2025",
             "language": "Python",
@@ -7072,7 +7072,7 @@
                 "macos"
             ],
             "category": "macos",
-            "stars": 4064,
+            "stars": 4067,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": "Objective-C",
@@ -7088,7 +7088,7 @@
                 "cross"
             ],
             "category": "audio-player",
-            "stars": 34144,
+            "stars": 34150,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -7105,11 +7105,11 @@
                 "mobile"
             ],
             "category": "browser",
-            "stars": 13972,
+            "stars": 13979,
             "flags": [
                 "custom-description"
             ],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "JavaScript",
             "license": "NOASSERTION",
             "homepage_url": "https://www.firefox.com/"
@@ -7125,9 +7125,9 @@
                 "cross"
             ],
             "category": "git-client",
-            "stars": 84139,
+            "stars": 84159,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/28/2026",
             "language": "Go",
             "license": "MIT",
             "homepage_url": ""
@@ -7141,9 +7141,9 @@
                 "mobile"
             ],
             "category": "context",
-            "stars": 14045,
+            "stars": 14048,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://omi.me"
@@ -7159,7 +7159,7 @@
                 "cross"
             ],
             "category": "container-management",
-            "stars": 53476,
+            "stars": 53482,
             "flags": [],
             "last_commit": "11/15/2026",
             "language": "Go",
@@ -7176,7 +7176,7 @@
                 "macos"
             ],
             "category": "assistant",
-            "stars": 33103,
+            "stars": 33122,
             "flags": [],
             "last_commit": "11/14/2026",
             "language": "Rust",
@@ -7192,9 +7192,9 @@
                 "android"
             ],
             "category": "uncategorized",
-            "stars": 31382,
+            "stars": 31414,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Lua",
             "license": "AGPL-3.0",
             "homepage_url": "http://koreader.rocks/"
@@ -7211,9 +7211,9 @@
                 "cross"
             ],
             "category": "code-assistant",
-            "stars": 136661,
+            "stars": 136717,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": ""
@@ -7229,7 +7229,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 84523,
+            "stars": 84628,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Go",
@@ -7247,9 +7247,9 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 32891,
+            "stars": 32912,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://dandavison.github.io/delta/"
@@ -7265,7 +7265,7 @@
                 "cross"
             ],
             "category": "terminal-utilities",
-            "stars": 24087,
+            "stars": 24121,
             "flags": [],
             "last_commit": "08/06/2026",
             "language": "Rust",
@@ -7281,7 +7281,7 @@
                 "n/a"
             ],
             "category": "uncategorized",
-            "stars": 35792,
+            "stars": 35793,
             "flags": [],
             "last_commit": "11/07/2026",
             "language": "Vim Script",
@@ -7297,7 +7297,7 @@
                 "selfhost"
             ],
             "category": "container-management",
-            "stars": 38926,
+            "stars": 38935,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -7313,7 +7313,7 @@
                 "selfhost"
             ],
             "category": "server-management",
-            "stars": 37537,
+            "stars": 37542,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -7332,9 +7332,9 @@
                 "web-cloud"
             ],
             "category": "wiki",
-            "stars": 22448,
+            "stars": 22453,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://docmost.com"
@@ -7352,7 +7352,7 @@
                 "firefox"
             ],
             "category": "information-processing",
-            "stars": 16192,
+            "stars": 16196,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Python",
@@ -7369,9 +7369,9 @@
                 "selfhost"
             ],
             "category": "manager",
-            "stars": 12417,
+            "stars": 12420,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "AGPL-3.0",
             "homepage_url": "https://koboldcpp.net"
@@ -7388,7 +7388,7 @@
                 "selfhost"
             ],
             "category": "model-tools",
-            "stars": 59,
+            "stars": 69,
             "flags": [],
             "last_commit": "11/11/2026",
             "language": null,
@@ -7404,9 +7404,9 @@
                 "cross"
             ],
             "category": "other",
-            "stars": 56083,
+            "stars": 56088,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-2.0",
             "homepage_url": "https://imhex.werwolv.net/"
@@ -7420,7 +7420,7 @@
                 "linux"
             ],
             "category": "uncategorized",
-            "stars": 2085,
+            "stars": 2087,
             "flags": [],
             "last_commit": "11/19/2026",
             "language": "Python",
@@ -7438,7 +7438,7 @@
             "category": "game-launcher",
             "stars": 10420,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "https://lutris.net"
@@ -7452,7 +7452,7 @@
                 "cross"
             ],
             "category": "container-management",
-            "stars": 8219,
+            "stars": 8221,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -7484,9 +7484,9 @@
                 "cross"
             ],
             "category": "game-launcher",
-            "stars": 17894,
+            "stars": 17907,
             "flags": [],
-            "last_commit": "11/18/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://hydralauncher.gg"
@@ -7504,9 +7504,9 @@
                 "web-cloud"
             ],
             "category": "diagrams",
-            "stars": 40456,
+            "stars": 40458,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/28/2026",
             "language": "JavaScript",
             "license": "AGPL-3.0",
             "homepage_url": "https://drawdb.app"
@@ -7523,7 +7523,7 @@
                 "firefox"
             ],
             "category": "note-taking",
-            "stars": 16063,
+            "stars": 16071,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "JavaScript",
@@ -7539,7 +7539,7 @@
                 "cross"
             ],
             "category": "image-editing",
-            "stars": 17960,
+            "stars": 17963,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C",
@@ -7555,9 +7555,9 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 47114,
+            "stars": 47119,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Haskell",
             "license": "GPL-2.0",
             "homepage_url": "https://pandoc.org"
@@ -7571,7 +7571,7 @@
                 "cross"
             ],
             "category": "system-monitoring",
-            "stars": 9542,
+            "stars": 9546,
             "flags": [],
             "last_commit": "10/30/2026",
             "language": "Svelte",
@@ -7588,7 +7588,7 @@
                 "web-cloud"
             ],
             "category": "automation",
-            "stars": 10563,
+            "stars": 10568,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Python",
@@ -7608,9 +7608,9 @@
                 "selfhost"
             ],
             "category": "system-monitoring",
-            "stars": 34014,
+            "stars": 34019,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Python",
             "license": "NOASSERTION",
             "homepage_url": "http://nicolargo.github.io/glances/"
@@ -7644,7 +7644,7 @@
                 "cross"
             ],
             "category": "system-monitoring",
-            "stars": 7267,
+            "stars": 7268,
             "flags": [],
             "last_commit": "11/12/2026",
             "language": "Python",
@@ -7663,7 +7663,7 @@
             "category": "media-management",
             "stars": 6645,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "GPL-3.0",
             "homepage_url": "https://tautulli.com"
@@ -7677,7 +7677,7 @@
                 "linux"
             ],
             "category": "system",
-            "stars": 7877,
+            "stars": 7880,
             "flags": [],
             "last_commit": "10/28/2026",
             "language": "Python",
@@ -7698,7 +7698,7 @@
             "category": "system-monitoring",
             "stars": 11182,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "C",
             "license": "NOASSERTION",
             "homepage_url": ""
@@ -7715,7 +7715,7 @@
                 "selfhost"
             ],
             "category": "diagrams",
-            "stars": 5181,
+            "stars": 5182,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -7733,9 +7733,9 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 33172,
+            "stars": 33227,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://cua.ai"
@@ -7749,9 +7749,9 @@
                 "selfhost"
             ],
             "category": "containers",
-            "stars": 24707,
+            "stars": 24713,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Go",
             "license": "Apache-2.0",
             "homepage_url": "https://argo-cd.readthedocs.io"
@@ -7766,7 +7766,7 @@
                 "mobile"
             ],
             "category": "games",
-            "stars": 30001,
+            "stars": 30005,
             "flags": [],
             "last_commit": "11/18/2026",
             "language": "Java",
@@ -7784,7 +7784,7 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 122251,
+            "stars": 122311,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Python",
@@ -7805,9 +7805,9 @@
                 "selfhost"
             ],
             "category": "password-manager",
-            "stars": 30859,
+            "stars": 30878,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://infisical.com"
@@ -7822,7 +7822,7 @@
                 "mobile"
             ],
             "category": "vpn",
-            "stars": 17291,
+            "stars": 17292,
             "flags": [],
             "last_commit": "09/03/2026",
             "language": "C++",
@@ -7839,9 +7839,9 @@
                 "selfhost"
             ],
             "category": "automation",
-            "stars": 212353,
+            "stars": 212408,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "NOASSERTION",
             "homepage_url": "https://n8n.io"
@@ -7857,7 +7857,7 @@
                 "cross"
             ],
             "category": "model-tools",
-            "stars": 11792,
+            "stars": 11793,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Python",
@@ -7875,7 +7875,7 @@
                 "cross"
             ],
             "category": "git-client",
-            "stars": 22696,
+            "stars": 22699,
             "flags": [],
             "last_commit": "10/06/2026",
             "language": "Rust",
@@ -7893,7 +7893,7 @@
                 "cross"
             ],
             "category": "file-manager",
-            "stars": 13222,
+            "stars": 13233,
             "flags": [],
             "last_commit": "11/12/2026",
             "language": "Rust",
@@ -7909,9 +7909,9 @@
                 "windows"
             ],
             "category": "window-management",
-            "stars": 15424,
+            "stars": 15427,
             "flags": [],
-            "last_commit": "11/15/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "NOASSERTION",
             "homepage_url": "https://lgug2z.github.io/komorebi/"
@@ -7927,7 +7927,7 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 12092,
+            "stars": 12094,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -7943,9 +7943,9 @@
                 "cross"
             ],
             "category": "git-client",
-            "stars": 22040,
+            "stars": 22047,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "NOASSERTION",
             "homepage_url": "https://gitbutler.com"
@@ -7959,7 +7959,7 @@
                 "windows"
             ],
             "category": "window-management",
-            "stars": 13055,
+            "stars": 13060,
             "flags": [],
             "last_commit": "06/20/2026",
             "language": "Rust",
@@ -7975,9 +7975,9 @@
                 "cross"
             ],
             "category": "video-editing",
-            "stars": 9779,
+            "stars": 9784,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "GPL-3.0",
             "homepage_url": "https://gyroflow.xyz"
@@ -8009,7 +8009,7 @@
                 "cross"
             ],
             "category": "search-engine",
-            "stars": 2716,
+            "stars": 2717,
             "flags": [],
             "last_commit": "06/27/2025",
             "language": "Rust",
@@ -8045,7 +8045,7 @@
                 "cross"
             ],
             "category": "file-manager",
-            "stars": 4855,
+            "stars": 4856,
             "flags": [],
             "last_commit": "11/17/2026",
             "language": "Rust",
@@ -8081,9 +8081,9 @@
                 "cross"
             ],
             "category": "mail",
-            "stars": 7734,
+            "stars": 7739,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": "https://pimalaya.org"
@@ -8099,9 +8099,9 @@
                 "cross"
             ],
             "category": "tools",
-            "stars": 7023,
+            "stars": 7024,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "MIT",
             "homepage_url": "https://crates.io/crates/skim"
@@ -8117,7 +8117,7 @@
             "category": "window-management",
             "stars": 29305,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "GPL-3.0",
             "homepage_url": "https://niri-wm.github.io/niri/"
@@ -8131,7 +8131,7 @@
                 "linux"
             ],
             "category": "window-management",
-            "stars": 10629,
+            "stars": 10630,
             "flags": [],
             "last_commit": "11/01/2026",
             "language": "C",
@@ -8163,7 +8163,7 @@
                 "linux"
             ],
             "category": "window-management",
-            "stars": 3054,
+            "stars": 3052,
             "flags": [],
             "last_commit": "11/03/2026",
             "language": "Rust",
@@ -8199,7 +8199,7 @@
                 "cross"
             ],
             "category": "vpn",
-            "stars": 15021,
+            "stars": 15040,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -8235,7 +8235,7 @@
                 "cross"
             ],
             "category": "prompt",
-            "stars": 14478,
+            "stars": 14479,
             "flags": [],
             "last_commit": "10/07/2026",
             "language": "Shell",
@@ -8253,7 +8253,7 @@
                 "cross"
             ],
             "category": "prompt",
-            "stars": 23800,
+            "stars": 23801,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Go",
@@ -8289,9 +8289,9 @@
                 "cross"
             ],
             "category": "prompt",
-            "stars": 60964,
+            "stars": 60991,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "ISC",
             "homepage_url": "https://starship.rs"
@@ -8321,9 +8321,9 @@
                 "windows"
             ],
             "category": "launcher",
-            "stars": 16111,
+            "stars": 16122,
             "flags": [],
-            "last_commit": "11/26/2026",
+            "last_commit": "11/28/2026",
             "language": "C#",
             "license": "MIT",
             "homepage_url": "https://flowlauncher.com"
@@ -8339,7 +8339,7 @@
                 "cross"
             ],
             "category": "launcher",
-            "stars": 16568,
+            "stars": 16570,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "C",
@@ -8355,9 +8355,9 @@
                 "windows"
             ],
             "category": "uncategorized",
-            "stars": 18718,
+            "stars": 18728,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "AGPL-3.0",
             "homepage_url": ""
@@ -8371,7 +8371,7 @@
                 "cross"
             ],
             "category": "api-client",
-            "stars": 19570,
+            "stars": 19574,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "Rust",
@@ -8387,7 +8387,7 @@
                 "cross"
             ],
             "category": "ide",
-            "stars": 48623,
+            "stars": 48631,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "JavaScript",
@@ -8403,7 +8403,7 @@
                 "cross"
             ],
             "category": "chat",
-            "stars": 3529,
+            "stars": 3526,
             "flags": [],
             "last_commit": "11/10/2026",
             "language": "TypeScript",
@@ -8420,9 +8420,9 @@
                 "vscode"
             ],
             "category": "canvas",
-            "stars": 136427,
+            "stars": 136473,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "MIT",
             "homepage_url": "https://excalidraw.com"
@@ -8438,7 +8438,7 @@
                 "selfhost"
             ],
             "category": "canvas",
-            "stars": 6442,
+            "stars": 6443,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "TypeScript",
@@ -8455,7 +8455,7 @@
                 "web-cloud"
             ],
             "category": "search-engine",
-            "stars": 9370,
+            "stars": 9372,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -8471,7 +8471,7 @@
                 "windows"
             ],
             "category": "windows",
-            "stars": 66814,
+            "stars": 66875,
             "flags": [],
             "last_commit": "11/23/2026",
             "language": "PowerShell",
@@ -8489,7 +8489,7 @@
                 "n/a"
             ],
             "category": "neovim-extensions",
-            "stars": 10572,
+            "stars": 10577,
             "flags": [],
             "last_commit": "06/19/2026",
             "language": "Lua",
@@ -8521,7 +8521,7 @@
                 "selfhost"
             ],
             "category": "markdown-editor",
-            "stars": 10166,
+            "stars": 10165,
             "flags": [],
             "last_commit": "10/02/2025",
             "language": "JavaScript",
@@ -8538,7 +8538,7 @@
                 "mobile"
             ],
             "category": "mail",
-            "stars": 5705,
+            "stars": 5706,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "TypeScript",
@@ -8555,9 +8555,9 @@
                 "mobile"
             ],
             "category": "social-network",
-            "stars": 50596,
+            "stars": 50582,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Ruby",
             "license": "AGPL-3.0",
             "homepage_url": "https://joinmastodon.org"
@@ -8575,7 +8575,7 @@
             "category": "git-client",
             "stars": 9431,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Scala",
             "license": "Apache-2.0",
             "homepage_url": "https://gitbucket.github.io/"
@@ -8589,7 +8589,7 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 39597,
+            "stars": 39598,
             "flags": [],
             "last_commit": "10/09/2026",
             "language": "TypeScript",
@@ -8622,9 +8622,9 @@
                 "web-cloud"
             ],
             "category": "model-tools",
-            "stars": 23521,
+            "stars": 23525,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Java",
             "license": "Apache-2.0",
             "homepage_url": "https://www.comet.com/docs/opik/"
@@ -8657,9 +8657,9 @@
                 "n/a"
             ],
             "category": "operating-system",
-            "stars": 34033,
+            "stars": 34044,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "BSD-2-Clause",
             "homepage_url": "https://serenityos.org"
@@ -8673,7 +8673,7 @@
                 "n/a"
             ],
             "category": "other",
-            "stars": 12089,
+            "stars": 12092,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C",
@@ -8691,9 +8691,9 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 32667,
+            "stars": 32686,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Rust",
             "license": "Apache-2.0",
             "homepage_url": "https://jj-vcs.dev"
@@ -8744,7 +8744,7 @@
                 "selfhost"
             ],
             "category": "ai-utilities",
-            "stars": 69568,
+            "stars": 69607,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Python",
@@ -8760,7 +8760,7 @@
                 "cross"
             ],
             "category": "game-launcher",
-            "stars": 19824,
+            "stars": 19847,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C++",
@@ -8776,9 +8776,9 @@
                 "cross"
             ],
             "category": "finance",
-            "stars": 9809,
+            "stars": 9824,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/28/2026",
             "language": "Rust",
             "license": "AGPL-3.0",
             "homepage_url": "https://wealthfolio.app"
@@ -8793,7 +8793,7 @@
                 "linux"
             ],
             "category": "system-monitoring",
-            "stars": 8483,
+            "stars": 8485,
             "flags": [],
             "last_commit": "11/20/2026",
             "language": "C",
@@ -8809,7 +8809,7 @@
                 "macos"
             ],
             "category": "launcher",
-            "stars": 2316,
+            "stars": 2315,
             "flags": [],
             "last_commit": "03/02/2026",
             "language": "Swift",
@@ -8825,7 +8825,7 @@
                 "android"
             ],
             "category": "launcher",
-            "stars": 4010,
+            "stars": 4009,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Kotlin",
@@ -8843,7 +8843,7 @@
                 "windows"
             ],
             "category": "package-manager",
-            "stars": 26651,
+            "stars": 26660,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "C++",
@@ -8862,7 +8862,7 @@
                 "windows"
             ],
             "category": "package-manager",
-            "stars": 24845,
+            "stars": 24846,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "PowerShell",
@@ -8878,9 +8878,9 @@
                 "cross"
             ],
             "category": "terminal-emulator",
-            "stars": 64561,
+            "stars": 64592,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "Zig",
             "license": "MIT",
             "homepage_url": "https://ghostty.org"
@@ -8894,9 +8894,9 @@
                 "selfhost"
             ],
             "category": "search-engine",
-            "stars": 39960,
+            "stars": 39988,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "AGPL-3.0",
             "homepage_url": "https://docs.searxng.org"
@@ -8910,7 +8910,7 @@
                 "windows"
             ],
             "category": "cleaner",
-            "stars": 22792,
+            "stars": 22808,
             "flags": [],
             "last_commit": "09/07/2026",
             "language": "C#",
@@ -8926,9 +8926,9 @@
                 "android"
             ],
             "category": "cleaner",
-            "stars": 8294,
+            "stars": 8302,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "Kotlin",
             "license": "GPL-3.0",
             "homepage_url": "https://play.google.com/store/apps/details?id=eu.darken.sdmse"
@@ -8942,9 +8942,9 @@
                 "windows"
             ],
             "category": "windows",
-            "stars": 141495,
+            "stars": 141522,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C",
             "license": "MIT",
             "homepage_url": ""
@@ -8958,7 +8958,7 @@
                 "windows"
             ],
             "category": "terminal-emulator",
-            "stars": 105532,
+            "stars": 105551,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "C++",
@@ -8974,9 +8974,9 @@
                 "selfhost"
             ],
             "category": "uncategorized",
-            "stars": 29113,
+            "stars": 29118,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "Python",
             "license": "MIT",
             "homepage_url": "https://archivebox.io"
@@ -8990,7 +8990,7 @@
                 "windows"
             ],
             "category": "system-monitoring",
-            "stars": 9476,
+            "stars": 9486,
             "flags": [],
             "last_commit": "11/11/2026",
             "language": "C#",
@@ -9006,7 +9006,7 @@
                 "selfhost"
             ],
             "category": "dev-tools",
-            "stars": 72814,
+            "stars": 72821,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Go",
@@ -9039,7 +9039,7 @@
                 "macos"
             ],
             "category": "firewall",
-            "stars": 13694,
+            "stars": 13709,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Objective-C",
@@ -9055,7 +9055,7 @@
                 "ios"
             ],
             "category": "llm-gui",
-            "stars": 2268,
+            "stars": 2267,
             "flags": [],
             "last_commit": "05/05/2025",
             "language": "Swift",
@@ -9073,7 +9073,7 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 27708,
+            "stars": 27715,
             "flags": [],
             "last_commit": "11/17/2026",
             "language": "Python",
@@ -9089,9 +9089,9 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 24842,
+            "stars": 24844,
             "flags": [],
-            "last_commit": "11/23/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "NOASSERTION",
             "homepage_url": "https://sqlitebrowser.org"
@@ -9105,9 +9105,9 @@
                 "cross"
             ],
             "category": "code-editor",
-            "stars": 28017,
+            "stars": 28050,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://onlook.com"
@@ -9123,9 +9123,9 @@
                 "n/a"
             ],
             "category": "other",
-            "stars": 16442,
+            "stars": 16443,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": "http://ardupilot.org/"
@@ -9140,9 +9140,9 @@
                 "linux"
             ],
             "category": "media-downloader",
-            "stars": 7834,
+            "stars": 7841,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C#",
             "license": "MIT",
             "homepage_url": "https://flathub.org/apps/details/org.nickvision.tubeconverter"
@@ -9156,7 +9156,7 @@
                 "selfhost"
             ],
             "category": "media-downloader",
-            "stars": 15374,
+            "stars": 15380,
             "flags": [],
             "last_commit": "11/24/2026",
             "language": "Python",
@@ -9172,7 +9172,7 @@
                 "android"
             ],
             "category": "media-downloader",
-            "stars": 31107,
+            "stars": 31140,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "Kotlin",
@@ -9188,7 +9188,7 @@
                 "cross"
             ],
             "category": "uncategorized",
-            "stars": 155973,
+            "stars": 156045,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "C",
@@ -9204,9 +9204,9 @@
                 "android"
             ],
             "category": "media-downloader",
-            "stars": 11358,
+            "stars": 11371,
             "flags": [],
-            "last_commit": "11/25/2026",
+            "last_commit": "11/29/2026",
             "language": "Kotlin",
             "license": "GPL-3.0",
             "homepage_url": "https://ytdlnis.org"
@@ -9220,7 +9220,7 @@
                 "selfhost"
             ],
             "category": "media-downloader",
-            "stars": 5477,
+            "stars": 5479,
             "flags": [],
             "last_commit": "12/16/2025",
             "language": "Elixir",
@@ -9236,7 +9236,7 @@
                 "selfhost"
             ],
             "category": "media-management",
-            "stars": 8628,
+            "stars": 8629,
             "flags": [],
             "last_commit": "11/26/2026",
             "language": "Python",
@@ -9252,9 +9252,9 @@
                 "n/a"
             ],
             "category": "other",
-            "stars": 8650,
+            "stars": 8653,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "C++",
             "license": "GPL-3.0",
             "homepage_url": "https://meshtastic.org"
@@ -9268,7 +9268,7 @@
                 "windows"
             ],
             "category": "windows",
-            "stars": 6186,
+            "stars": 6190,
             "flags": [],
             "last_commit": "11/17/2026",
             "language": "C++",
@@ -9287,9 +9287,9 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 109260,
+            "stars": 109336,
             "flags": [],
-            "last_commit": "11/28/2026",
+            "last_commit": "11/29/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://geminicli.com"
@@ -9303,7 +9303,7 @@
                 "macos"
             ],
             "category": "containers",
-            "stars": 52098,
+            "stars": 52122,
             "flags": [],
             "last_commit": "11/13/2026",
             "language": "Swift",
@@ -9319,7 +9319,7 @@
                 "windows"
             ],
             "category": "containers",
-            "stars": 34482,
+            "stars": 34489,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C++",
@@ -9335,7 +9335,7 @@
                 "windows"
             ],
             "category": "container-management",
-            "stars": 4075,
+            "stars": 4078,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "Dart",
@@ -9354,7 +9354,7 @@
                 "web-cloud"
             ],
             "category": "dev-tools",
-            "stars": 44626,
+            "stars": 44633,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "TypeScript",
@@ -9370,7 +9370,7 @@
                 "cross"
             ],
             "category": "network",
-            "stars": 43367,
+            "stars": 43382,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Rust",
@@ -9389,7 +9389,7 @@
                 "web-cloud"
             ],
             "category": "api-client",
-            "stars": 81003,
+            "stars": 81013,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
@@ -9423,7 +9423,7 @@
                 "windows"
             ],
             "category": "system",
-            "stars": 7525,
+            "stars": 7526,
             "flags": [],
             "last_commit": "07/24/2025",
             "language": "C#",
@@ -9439,7 +9439,7 @@
                 "cross"
             ],
             "category": "agent",
-            "stars": 22465,
+            "stars": 22471,
             "flags": [],
             "last_commit": "11/06/2026",
             "language": "TypeScript",
@@ -9472,9 +9472,9 @@
                 "cross"
             ],
             "category": "container-management",
-            "stars": 7427,
+            "stars": 7428,
             "flags": [],
-            "last_commit": "11/27/2026",
+            "last_commit": "11/28/2026",
             "language": "TypeScript",
             "license": "Apache-2.0",
             "homepage_url": "https://rancherdesktop.io"
@@ -9508,7 +9508,7 @@
                 "cross"
             ],
             "category": "containers",
-            "stars": 31868,
+            "stars": 31870,
             "flags": [],
             "last_commit": "10/13/2026",
             "language": "Go",
@@ -9524,7 +9524,7 @@
                 "windows"
             ],
             "category": "system-monitoring",
-            "stars": 16601,
+            "stars": 16606,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C",
@@ -9556,7 +9556,7 @@
                 "cross"
             ],
             "category": "audio-editor",
-            "stars": 15502,
+            "stars": 15506,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "C++",
@@ -9575,7 +9575,7 @@
                 "cross"
             ],
             "category": "media-management",
-            "stars": 15994,
+            "stars": 15998,
             "flags": [],
             "last_commit": "11/28/2026",
             "language": "Python",
@@ -9609,7 +9609,7 @@
                 "cross"
             ],
             "category": "dev-tools",
-            "stars": 7507,
+            "stars": 7518,
             "flags": [],
             "last_commit": "11/25/2026",
             "language": "TypeScript",
@@ -9625,7 +9625,7 @@
                 "selfhost"
             ],
             "category": "uncategorized",
-            "stars": 24018,
+            "stars": 24030,
             "flags": [],
             "last_commit": "11/27/2026",
             "language": "TypeScript",
